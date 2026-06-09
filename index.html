@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taste Haven Restaurant | Fine Dining & Culinary Art</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience premium fine dining at Taste Haven Restaurant. Indulge in gourmet pizzas, pastas, burgers, biryanis, and desserts crafted by world-class chefs. Book your table today.">
+  <meta name="keywords" content="Taste Haven, Restaurant, Fine Dining, Gourmet Pizza, Pasta, Biryani, Booking, Table Reservation">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+    1. Header & Navigation (Navbar)
+  ============================================================ -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="#hero" id="navBrand">
+        <i class="fa-solid fa-utensils text-warning me-2"></i>Taste<span>Haven</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#hero" id="navLinkHome">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about" id="navLinkAbout">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#menu" id="navLinkMenu">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#offers" id="navLinkOffers">Special Offers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery" id="navLinkGallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#testimonials" id="navLinkTestimonials">Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#reservation" id="navLinkReservation">Book A Table</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact" id="navLinkContact">Contact</a>
+          </li>
+        </ul>
+        <div class="ms-lg-3">
+          <a href="#reservation" class="btn btn-gold btn-sm d-none d-lg-inline-block" id="navBtnReserve">Reserve Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+    2. Hero Section
+  ============================================================ -->
+  <header id="hero" style="background-image: url('assets/images/hero_bg.png');">
+    <div class="container text-center text-lg-start">
+      <div class="row align-items-center justify-content-center justify-content-lg-start">
+        <div class="col-lg-8">
+          <span class="hero-subtitle">Welcome to Taste Haven</span>
+          <h1 class="hero-title">Experience the Art of <span>Fine Dining</span></h1>
+          <p class="hero-tagline">Indulge in a sensory culinary journey where classic flavors meet modern innovation, crafted lovingly with local, seasonal ingredients.</p>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-gold me-3" id="heroBtnMenu"><i class="fa-solid fa-utensils me-2"></i>View Menu</a>
+            <a href="#reservation" class="btn btn-outline-gold" id="heroBtnReserve"><i class="fa-solid fa-calendar-check me-2"></i>Reserve Table</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll-btn" id="heroScrollArrow">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </header>
+
+  <!-- ============================================================
+    3. About Us Section
+  ============================================================ -->
+  <section id="about" class="section-padding reveal">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text Column -->
+        <div class="col-lg-6 mb-5 mb-lg-0">
+          <div class="about-story">
+            <span class="section-subtitle">Our Story</span>
+            <h2 class="section-title text-start mb-4">Culinary Excellence Since 2012</h2>
+            <p class="about-highlight">We believe that dining is not just about eating; it is an unforgettable performance of flavor, texture, and ambience.</p>
+            <p class="text-muted">Born from a passion for authentic culinary traditions, Taste Haven brings together award-winning recipes and a warm, elegant atmosphere. Led by Executive Chef Elena Rostova, our kitchen combines global techniques with locally-sourced organic ingredients to deliver masterpieces on every plate.</p>
+            
+            <div class="about-features row mt-4">
+              <div class="col-sm-6 mb-3">
+                <div class="about-feature-item">
+                  <i class="fa-solid fa-leaf"></i>
+                  <span>100% Fresh Ingredients</span>
+                </div>
+              </div>
+              <div class="col-sm-6 mb-3">
+                <div class="about-feature-item">
+                  <i class="fa-solid fa-award"></i>
+                  <span>Award Winning Chefs</span>
+                </div>
+              </div>
+              <div class="col-sm-6 mb-3">
+                <div class="about-feature-item">
+                  <i class="fa-solid fa-champagne-glasses"></i>
+                  <span>Upscale Ambience</span>
+                </div>
+              </div>
+              <div class="col-sm-6 mb-3">
+                <div class="about-feature-item">
+                  <i class="fa-solid fa-heart"></i>
+                  <span>Made With Love</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#reservation" class="btn btn-gold" id="aboutBtnReadMore">Book A Table Now</a>
+          </div>
+        </div>
+        
+        <!-- Image Column -->
+        <div class="col-lg-6">
+          <div class="about-img-wrapper text-center">
+            <img src="assets/images/chef.png" alt="Chef Elena Rostova" class="img-fluid">
+            <div class="about-badge">
+              <span class="num">14+</span>
+              <span class="txt">Years of<br>Excellence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    4. Featured Menu Section
+  ============================================================ -->
+  <section id="menu" class="section-padding bg-cream reveal">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Taste the Best</span>
+        <h2 class="section-title">Our Featured Menu</h2>
+      </div>
+      
+      <!-- Category Tabs -->
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+          <button class="menu-tab-btn active" data-filter="all" id="menuBtnAll">All Dishes</button>
+          <button class="menu-tab-btn" data-filter="pizza" id="menuBtnPizza">Pizza</button>
+          <button class="menu-tab-btn" data-filter="pasta" id="menuBtnPasta">Pasta</button>
+          <button class="menu-tab-btn" data-filter="burger" id="menuBtnBurger">Burger</button>
+          <button class="menu-tab-btn" data-filter="biryani" id="menuBtnBiryani">Biryani</button>
+          <button class="menu-tab-btn" data-filter="dessert" id="menuBtnDessert">Desserts</button>
+          <button class="menu-tab-btn" data-filter="beverage" id="menuBtnBeverage">Beverages</button>
+        </div>
+      </div>
+      
+      <!-- Menu Grid -->
+      <div class="row g-4" id="menuGrid">
+        
+        <!-- Pizza 1 -->
+        <div class="col-md-6 col-lg-4 menu-col" data-category="pizza">
+          <div class="menu-card">
+            <div class="menu-img-wrapper">
+              <span class="menu-badge">Best Seller</span>
+              <img src="assets/images/pizza.png" alt="Margherita Gold Pizza">
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <span class="menu-price">$18.99</span>
+                <span class="menu-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+              <h3 class="menu-title">Margherita Gold</h3>
+              <p class="menu-text">Classic Neapolitan style pizza with fresh san marzano tomatoes, buffalo mozzarella, and fresh basil, drizzled with premium gold-infused olive oil.</p>
+              <a href="#reservation" class="btn btn-outline-gold w-100" id="orderMargherita">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pasta 1 -->
+        <div class="col-md-6 col-lg-4 menu-col" data-category="pasta">
+          <div class="menu-card">
+            <div class="menu-img-wrapper">
+              <span class="menu-badge">Signature</span>
+              <img src="assets/images/pasta.png" alt="Creamy Fettuccine Carbonara">
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <span class="menu-price">$22.50</span>
+                <span class="menu-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+              <h3 class="menu-title">Fettuccine Carbonara</h3>
+              <p class="menu-text">Rich cage-free egg yolk sauce, aged pecorino romano, crispy cured guanciale, and cracked black pepper tossed with artisan house-made fettuccine.</p>
+              <a href="#reservation" class="btn btn-outline-gold w-100" id="orderCarbonara">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Burger 1 -->
+        <div class="col-md-6 col-lg-4 menu-col" data-category="burger">
+          <div class="menu-card">
+            <div class="menu-img-wrapper">
+              <span class="menu-badge">Luxury Selection</span>
+              <img src="assets/images/burger.png" alt="Wagyu Gold Burger">
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <span class="menu-price">$24.00</span>
+                <span class="menu-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+              <h3 class="menu-title">Wagyu Gold Burger</h3>
+              <p class="menu-text">Pan-seared premium wagyu beef patty on a toasted brioche bun, topped with caramelized shallots, aged gruyère cheese, and edible gold flakes.</p>
+              <a href="#reservation" class="btn btn-outline-gold w-100" id="orderBurger">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Biryani 1 -->
+        <div class="col-md-6 col-lg-4 menu-col" data-category="biryani">
+          <div class="menu-card">
+            <div class="menu-img-wrapper">
+              <span class="menu-badge">Popular</span>
+              <img src="assets/images/biryani.png" alt="Fragrant Chicken Biryani">
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <span class="menu-price">$19.99</span>
+                <span class="menu-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+              <h3 class="menu-title">Royal Chicken Biryani</h3>
+              <p class="menu-text">Aromatic basmati rice layered with overnight saffron-marinated tender chicken, fried onions, mint, and secret royal spices cooked in dum style.</p>
+              <a href="#reservation" class="btn btn-outline-gold w-100" id="orderBiryani">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dessert 1 -->
+        <div class="col-md-6 col-lg-4 menu-col" data-category="dessert">
+          <div class="menu-card">
+            <div class="menu-img-wrapper">
+              <span class="menu-badge">Chef's Special</span>
+              <img src="assets/images/dessert.jpg" alt="Molten Lava Cake">
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <span class="menu-price">$12.50</span>
+                <span class="menu-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+              <h3 class="menu-title">Molten Lava Cake</h3>
+              <p class="menu-text">Rich Belgian dark chocolate cake with a warm flowing molten chocolate center, served with fresh raspberry coulis and vanilla bean gelato.</p>
+              <a href="#reservation" class="btn btn-outline-gold w-100" id="orderLavaCake">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beverage 1 -->
+        <div class="col-md-6 col-lg-4 menu-col" data-category="beverage">
+          <div class="menu-card">
+            <div class="menu-img-wrapper">
+              <span class="menu-badge">Refreshing</span>
+              <img src="assets/images/beverage.jpg" alt="Signature Gold Cocktail">
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <span class="menu-price">$14.00</span>
+                <span class="menu-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+              </div>
+              <h3 class="menu-title">Gold Shimmer Cocktail</h3>
+              <p class="menu-text">Craft bourbon infused with citrus bitters, fresh orange zest, premium honey syrup, and finished with a mesmerizing edible gold dust spray.</p>
+              <a href="#reservation" class="btn btn-outline-gold w-100" id="orderCocktail">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    5. Special Offers Section
+  ============================================================ -->
+  <section id="offers" class="section-padding bg-dark-brown reveal">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Exclusive Privileges</span>
+        <h2 class="section-title">Special Offers</h2>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Offer 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="offer-card">
+            <div>
+              <span class="offer-badge">Weekend Feast</span>
+              <h3 class="offer-title">Save <span>25% Off</span> on Family Dinners</h3>
+              <p class="offer-text">Make weekends memorable. Enjoy 25% discount on all family tables ordering 4 or more entrees. Valid on Friday, Saturday, and Sunday.</p>
+            </div>
+            <div class="offer-footer">
+              <span class="offer-code">Code: HAVEN25</span>
+              <span class="offer-promo">Active Offer</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Offer 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="offer-card">
+            <div>
+              <span class="offer-badge">Chef's Treat</span>
+              <h3 class="offer-title">Free Dessert <span>with Booking</span></h3>
+              <p class="offer-text">Book your table online using our reservation portal and receive a complimentary signature Molten Lava Cake or Panna Cotta with your meal.</p>
+            </div>
+            <div class="offer-footer">
+              <span class="offer-code">Code: SWEETBOOK</span>
+              <span class="offer-promo">Active Offer</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Offer 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="offer-card">
+            <div>
+              <span class="offer-badge">Mid-Week Special</span>
+              <h3 class="offer-title">Wine Bottle <span>At Half Price</span></h3>
+              <p class="offer-text">Every Wednesday and Thursday night, pair your gourmet dinner with any bottle of premium house wine at an exclusive 50% discount.</p>
+            </div>
+            <div class="offer-footer">
+              <span class="offer-code">Code: WINE50</span>
+              <span class="offer-promo">Active Offer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    6. Gallery Section
+  ============================================================ -->
+  <section id="gallery" class="section-padding reveal">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Visual Delights</span>
+        <h2 class="section-title">Our Gallery</h2>
+      </div>
+      
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item" id="galleryItem1">
+          <img src="assets/images/gallery_1.jpg" alt="Taste Haven Ambience">
+          <div class="gallery-overlay">
+            <i class="fa-regular fa-image"></i>
+            <h4>Intimate Ambience</h4>
+            <p>Our Dining Room</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item" id="galleryItem2">
+          <img src="assets/images/gallery_2.jpg" alt="Chef plating pasta">
+          <div class="gallery-overlay">
+            <i class="fa-regular fa-image"></i>
+            <h4>Chef's Craft</h4>
+            <p>Artisanal Preparation</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item" id="galleryItem3">
+          <img src="assets/images/gallery_3.jpg" alt="Delicious appetizers">
+          <div class="gallery-overlay">
+            <i class="fa-regular fa-image"></i>
+            <h4>Plated Starters</h4>
+            <p>Culinary Precision</p>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="gallery-item" id="galleryItem4">
+          <img src="assets/images/gallery_4.jpg" alt="Signature cocktails">
+          <div class="gallery-overlay">
+            <i class="fa-regular fa-image"></i>
+            <h4>Signature Cocktails</h4>
+            <p>Mixology Lounge</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    7. Testimonials Section
+  ============================================================ -->
+  <section id="testimonials" class="section-padding bg-cream reveal">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Guest Experience</span>
+        <h2 class="section-title">Client Reviews</h2>
+      </div>
+      
+      <div class="testimonials-wrapper">
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+          
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          
+          <div class="carousel-inner">
+            <!-- Review 1 -->
+            <div class="carousel-item active">
+              <div class="testimonial-card">
+                <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                <div class="testimonial-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Taste Haven is hands down the finest culinary experience in the city. The Margherita Gold pizza was extraordinary, and the gold shimmer cocktail blew me away. Every detail, from the ambient glassmorphism lights to the outstanding hospitality, was flawless."</p>
+                <h4 class="testimonial-author">Sarah Jenkins</h4>
+                <p class="testimonial-role">Food Critic, Culinary Magazine</p>
+              </div>
+            </div>
+            
+            <!-- Review 2 -->
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                <div class="testimonial-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"We booked the private dining lounge for our anniversary. The Dum Biryani was exceptionally fragrant and flavorful, reminiscent of royal banquets. The chef personally checked on our table, which made us feel incredibly welcome. A solid ten out of ten!"</p>
+                <h4 class="testimonial-author">David K. &amp; Family</h4>
+                <p class="testimonial-role">Valued Guests</p>
+              </div>
+            </div>
+            
+            <!-- Review 3 -->
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                <div class="testimonial-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="testimonial-text">"An absolute masterpiece of design and dining. The chocolate lava cake is a molten dream, and their Wagyu Burger lives up to every bit of the luxury selection label. The warm gold color theme makes you feel like you are dining in royalty."</p>
+                <h4 class="testimonial-author">Marcus Sterling</h4>
+                <p class="testimonial-role">Connoisseur</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    8. Reservation Section
+  ============================================================ -->
+  <section id="reservation" class="section-padding reveal" style="background-image: url('assets/images/hero_bg.png');">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 col-xl-8">
+          <div class="reservation-box">
+            <div class="section-header text-center mb-5">
+              <span class="section-subtitle">Reserve Table</span>
+              <h2 class="section-title text-white">Book Your Experience</h2>
+              <p class="text-light mt-3">We recommend booking in advance. Complete this secure form, and we will prepare your table.</p>
+            </div>
+            
+            <form id="reservationForm" novalidate>
+              <div class="row">
+                <!-- Name -->
+                <div class="col-md-6 form-group-custom">
+                  <label for="resName" class="form-label text-warning"><i class="fa-solid fa-user me-2"></i>Full Name</label>
+                  <input type="text" class="form-control form-control-custom" id="resName" placeholder="Your Name" required>
+                  <div class="invalid-feedback-custom">Please enter your name (at least 2 characters).</div>
+                </div>
+                
+                <!-- Email -->
+                <div class="col-md-6 form-group-custom">
+                  <label for="resEmail" class="form-label text-warning"><i class="fa-solid fa-envelope me-2"></i>Email Address</label>
+                  <input type="email" class="form-control form-control-custom" id="resEmail" placeholder="yourname@domain.com" required>
+                  <div class="invalid-feedback-custom">Please enter a valid email address.</div>
+                </div>
+                
+                <!-- Phone -->
+                <div class="col-md-6 form-group-custom">
+                  <label for="resPhone" class="form-label text-warning"><i class="fa-solid fa-phone me-2"></i>Phone Number</label>
+                  <input type="tel" class="form-control form-control-custom" id="resPhone" placeholder="10-digit number" required>
+                  <div class="invalid-feedback-custom">Please enter a valid 10-digit phone number.</div>
+                </div>
+                
+                <!-- Guests -->
+                <div class="col-md-6 form-group-custom">
+                  <label for="resGuests" class="form-label text-warning"><i class="fa-solid fa-users me-2"></i>Number of Guests</label>
+                  <select class="form-control form-control-custom" id="resGuests" required>
+                    <option value="" disabled selected>Select Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="10">10 Guests</option>
+                    <option value="12">12 Guests</option>
+                    <option value="15">15 Guests</option>
+                    <option value="20">Large Group (20 max)</option>
+                  </select>
+                  <div class="invalid-feedback-custom">Please select guest count.</div>
+                </div>
+                
+                <!-- Date -->
+                <div class="col-md-6 form-group-custom">
+                  <label for="resDate" class="form-label text-warning"><i class="fa-solid fa-calendar me-2"></i>Booking Date</label>
+                  <input type="date" class="form-control form-control-custom" id="resDate" required>
+                  <div class="invalid-feedback-custom">Please select a valid date (today or future).</div>
+                </div>
+                
+                <!-- Time -->
+                <div class="col-md-6 form-group-custom">
+                  <label for="resTime" class="form-label text-warning"><i class="fa-solid fa-clock me-2"></i>Booking Time</label>
+                  <input type="time" class="form-control form-control-custom" id="resTime" required>
+                  <div class="invalid-feedback-custom">We are open 11:00 AM to 10:00 PM.</div>
+                </div>
+              </div>
+              
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-gold btn-lg w-100 py-3" id="btnSubmitReservation"><i class="fa-solid fa-circle-check me-2"></i>Confirm Table Booking</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    9. Contact Section
+  ============================================================ -->
+  <section id="contact" class="section-padding reveal">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Find &amp; Reach Us</span>
+        <h2 class="section-title">Contact Information</h2>
+      </div>
+      
+      <div class="row g-4 align-items-stretch">
+        <!-- Contact Information Column -->
+        <div class="col-lg-5">
+          <div class="contact-info-wrapper">
+            <h3 class="mb-4" style="font-size:1.6rem; font-weight:700;">Get In Touch</h3>
+            <p class="text-muted mb-4">Have questions about private dining, menu catering, or want to make a special request? Reach out to us, and our concierge will get back to you.</p>
+            
+            <!-- Address -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Our Location</h5>
+                <p>124 Golden Meadows Blvd, Suite 100, Flavor Town, CA 90210</p>
+              </div>
+            </div>
+            
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Call Us</h5>
+                <p>+1 (555) 346-4283 (FINE-AVE)</p>
+              </div>
+            </div>
+            
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Email Us</h5>
+                <p>concierge@tastehavenrestaurant.com</p>
+              </div>
+            </div>
+            
+            <!-- Social links -->
+            <div class="social-links-container mt-4">
+              <h5 class="mb-3" style="font-size: 1rem; font-weight:700; text-transform:uppercase; color:var(--color-primary-light);">Follow Our Story</h5>
+              <div class="social-links">
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="social-icon" aria-label="Yelp"><i class="fa-brands fa-yelp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Google Map Embed Column -->
+        <div class="col-lg-7">
+          <div class="map-wrapper">
+            <!-- Embedded Google Map centered in CA 90210 / Beverly Hills style -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3304.453008985141!2d-118.4028392!3d34.0707323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc07d6eb7f2d%3A0xc07c570f7fe9132!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Taste Haven Location Map"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+    10. Footer Section
+  ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        
+        <!-- Column 1: Brand Info -->
+        <div class="col-md-6 col-lg-4">
+          <a class="footer-brand" href="#hero">
+            <i class="fa-solid fa-utensils text-warning me-2"></i>Taste<span>Haven</span>
+          </a>
+          <p class="footer-logo-desc mt-3">Indulge in a premium sensory culinary journey where class flavors meet modern innovation, crafted lovingly with local, seasonal ingredients.</p>
+          <p class="mb-1"><i class="fa-solid fa-phone text-warning me-2"></i> +1 (555) 346-4283</p>
+          <p><i class="fa-solid fa-envelope text-warning me-2"></i> concierge@tastehaven.com</p>
+        </div>
+        
+        <!-- Column 2: Quick Links -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Featured Menu</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#gallery">Our Gallery</a></li>
+            <li><a href="#reservation">Book A Table</a></li>
+          </ul>
+        </div>
+        
+        <!-- Column 3: Hours -->
+        <div class="col-md-6 col-lg-4 footer-hours">
+          <h4 class="footer-title">Opening Hours</h4>
+          <p><span class="day">Monday - Thursday</span> <span class="time">11:00 AM - 10:00 PM</span></p>
+          <p><span class="day">Friday - Saturday</span> <span class="time">11:00 AM - 11:30 PM</span></p>
+          <p><span class="day">Sunday Brunch</span> <span class="time">10:00 AM - 04:00 PM</span></p>
+          <p><span class="day">Sunday Dinner</span> <span class="time">05:00 PM - 10:00 PM</span></p>
+          <p class="text-warning mt-3" style="font-size:0.85rem;"><i class="fa-solid fa-info-circle me-1"></i> Kitchen closes 30 minutes before closing time.</p>
+        </div>
+        
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Taste Haven Restaurant. All Rights Reserved. Designed for Luxury &amp; Fine Dining.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+    11. Modals (Success Feedback & Image Lightbox)
+  ============================================================ -->
+  
+  <!-- Success Modal -->
+  <div class="modal fade success-modal" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="success-icon-wrapper">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+        </div>
+        <div class="modal-body">
+          <h3 class="modal-title mb-3" id="successModalLabel" style="font-weight:700; color:var(--color-gold);">Booking Confirmed!</h3>
+          <div id="reservationSummary">
+            <!-- Inserted by script.js -->
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-gold px-4" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal fade lightbox-modal" id="lightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content text-center">
+        <div class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <img src="" id="lightboxImage" class="img-fluid lightbox-img" alt="Enlarged gallery food photo">
+          <div class="mt-3 text-white pb-3">
+            <h4 id="lightboxTitle" class="text-warning mb-1" style="font-family: var(--font-header);"></h4>
+            <p id="lightboxDescription" class="mb-0" style="font-size:0.9rem; text-transform: uppercase; letter-spacing:1px; color:#FFF8E1;"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+    12. Scripts
+  ============================================================ -->
+  <!-- Bootstrap 5 Bundle JS (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6Rzsn9gIdSLKBdgVm7357cZ6578238L1LD%2F15P%2B16Ep7Q9Q+zqX6gSbd85u4mG4" crossorigin="anonymous"></script>
+  
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
